@@ -3,6 +3,16 @@
   "contactEmail": "info@city-c.net",
   "properties": [
     {
+      "id": "bukken-010",
+      "name": "伊勢原市東富岡　店舗＋山林付きログハウス",
+      "address": "伊勢原市東富岡125－1",
+      "price": "9,700万円",
+      "status": "販売中",
+      "updatedAt": "2026-12-07T18:12:48+09:00",
+      "note": "居住中に付き、当日内覧不可。",
+      "documents": []
+    },
+    {
       "id": "bukken-009",
       "name": "藤沢市西俣野　築浅戸建",
       "address": "藤沢市西俣野306－12",
