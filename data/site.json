@@ -8,9 +8,14 @@
       "address": "伊勢原市東富岡125－1",
       "price": "9,700万円",
       "status": "販売中",
-      "updatedAt": "2026-12-07T18:14:38+09:00",
+      "updatedAt": "2026-12-07T18:15:03+09:00",
       "note": "居住中に付き、当日内覧不可。",
-      "documents": []
+      "documents": [
+        {
+          "name": "販売図面",
+          "url": "./documents/bukken-010-1796634891124.pdf"
+        }
+      ]
     },
     {
       "id": "bukken-009",
