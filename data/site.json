@@ -18,45 +18,6 @@
       ]
     },
     {
-      "id": "bukken-009",
-      "name": "藤沢市西俣野　築浅戸建",
-      "address": "藤沢市西俣野306－12",
-      "price": "4,980万円",
-      "status": "販売中",
-      "updatedAt": "2026-12-24T11:46:27+09:00",
-      "note": "鍵は現地対応になります。",
-      "documents": [
-        {
-          "name": "藤沢市　西俣野 (1)",
-          "url": "./documents/bukken-009-1794562641897.pdf"
-        },
-        {
-          "name": "建物全部事項",
-          "url": "./documents/bukken-009-1794616387276.pdf"
-        },
-        {
-          "name": "建物図面",
-          "url": "./documents/bukken-009-1794616391416.pdf"
-        },
-        {
-          "name": "公図",
-          "url": "./documents/bukken-009-1794616398541.pdf"
-        },
-        {
-          "name": "測量図",
-          "url": "./documents/bukken-009-1794616403109.pdf"
-        },
-        {
-          "name": "土地全部事項",
-          "url": "./documents/bukken-009-1794616408172.pdf"
-        },
-        {
-          "name": "西俣野　役所調査資料",
-          "url": "./documents/bukken-009-1794616414184.pdf"
-        }
-      ]
-    },
-    {
       "id": "bukken-008",
       "name": "足柄上郡中井町北田　築浅デザイナーズ平屋⼾建",
       "address": "足柄上郡中井町北田５２９－５",
